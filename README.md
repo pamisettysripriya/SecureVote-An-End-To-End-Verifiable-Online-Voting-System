@@ -1,4 +1,4 @@
-# SecureVote – Privacy Preserving Online Voting System
+# SecureVote - Privacy Preserving Online Voting System
 
 SecureVote is a secure web-based electronic voting system that ensures voter privacy, election transparency, and verifiable results using modern cryptographic techniques.
 
